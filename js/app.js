@@ -549,8 +549,16 @@ async function init() {
     // Release external links
     const linksWrap = $('#album-links');
     linksWrap.innerHTML = '';
+    const neUrl = bandData.links?.neteaseMusic?.[track.id] || bandData.links?.neteaseArtist;
     const bcUrl = bandData.links?.bandcampReleases?.[track.id];
     const amUrl = bandData.links?.appleMusic?.[track.id];
+    if (neUrl) {
+      const a = createEl('a', 'btn-chip', '网易云音乐 ↗');
+      a.href = neUrl;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      linksWrap.appendChild(a);
+    }
     if (bcUrl) {
       const a = createEl('a', 'btn-chip', 'Bandcamp ↗');
       a.href = bcUrl;
@@ -796,6 +804,7 @@ function renderFooter(bandData) {
   const linksUl = $('#footer-links-list');
   linksUl.innerHTML = '';
   const officialEntries = [
+    ['网易云音乐 · Chinese Football 艺人主页', bandData.links?.neteaseArtist],
     ['Bilibili 官方频道 · ChineseFootball', bandData.links?.bilibili],
     ['Bandcamp 官方主页', bandData.links?.bandcamp],
     ['Apple Music · Win&Lose', bandData.links?.appleMusic?.['win-and-lose']],
