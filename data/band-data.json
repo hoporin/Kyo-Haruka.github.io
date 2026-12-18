@@ -396,6 +396,13 @@
   ],
   "links": {
     "bilibili": "https://space.bilibili.com/385376174",
+    "neteaseArtist": "https://music.163.com/#/artist?id=1081839",
+    "neteaseMusic": {
+      "chinese-football": "https://music.163.com/#/album?id=3314467",
+      "new-challenger": "https://music.163.com/#/album?id=36416456",
+      "continue": "https://music.163.com/#/album?id=75727755",
+      "win-and-lose": "https://music.163.com/#/album?id=157328702"
+    },
     "bandcamp": "https://chinesefootball.bandcamp.com/",
     "bandcampReleases": {
       "chinese-football": "https://chinesefootball.bandcamp.com/album/chinese-football",
